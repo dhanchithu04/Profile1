@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M. Dhanapackiam – Software Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--soft:#eef6fd;--blue:#2f8fe0;--deep:#0f3a63;--ink:#17314a;--mute:#5d7690;--line:#d6e7f6;--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1b2a;--soft:#12263a;--blue:#6bb8f5;--deep:#dcecfb;--ink:#e3eef9;--mute:#9bb4cc;--line:#22405c;--card:#122638}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;color:var(--deep);margin:0}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:14px 16px}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+nav a:hover{color:var(--blue)}
+section{max-width:960px;margin:0 auto;padding:64px 22px}
+.hero{background:linear-gradient(180deg,var(--soft),var(--bg));max-width:none;padding:0}
+.hero-in{max-width:960px;margin:0 auto;padding:88px 22px 72px}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.1;letter-spacing:-.02em}
+.hero .role{font:600 clamp(18px,2.6vw,24px) Sora,sans-serif;color:var(--blue);margin:14px 0 18px}
+.hero p{max-width:560px;color:var(--mute);margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--blue)}
+.btn.p{background:var(--blue);color:#fff}
+.btn.s{color:var(--blue)}
+h2{font-size:28px;margin-bottom:26px;padding-bottom:10px;border-bottom:3px solid var(--blue);display:inline-block}
+.alt{background:var(--soft);max-width:none}
+.alt>div{max-width:960px;margin:0 auto;padding:64px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:18px;margin-bottom:6px}
+.meta{color:var(--mute);font-size:14px}
+.big{font:700 34px Sora,sans-serif;color:var(--blue);margin:8px 0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0;padding:0;list-style:none}
+.chips li{background:var(--soft);border:1px solid var(--line);color:var(--deep);padding:7px 16px;border-radius:999px;font-weight:500;font-size:15px}
+.alt .chips li{background:var(--card)}
+.sub{font:600 17px Sora,sans-serif;color:var(--deep);margin:26px 0 4px}
+.tl{border-left:3px solid var(--blue);padding-left:22px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+footer{text-align:center;padding:28px 16px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+<a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home"><div class="hero-in">
+<h1>M. Dhanapackiam</h1>
+<div class="role">Software Developer · Python · Java · C/C++</div>
+<p>Final-year MCA student who enjoys turning problems into clean, working code. I bring strong fundamentals in programming, careful debugging, and a design eye from my UI/UX internship.</p>
+<div class="btns">
+<a class="btn p" href="mailto:dhanchithu04@gmail.com">Email me</a>
+<a class="btn s" href="#projects">See my projects</a>
+</div>
+</div></section>
+
+<section id="skills">
+<h2>Technical skills</h2>
+<div class="sub" style="margin-top:0">Languages</div>
+<ul class="chips"><li>Python</li><li>Java</li><li>C++</li><li>C</li></ul>
+<div class="sub">Professional strengths</div>
+<ul class="chips"><li>Problem solving</li><li>Debugging</li><li>Time management</li><li>Communication</li><li>UI/UX design</li></ul>
+<div class="sub">Certifications</div>
+<div class="grid">
+<div class="card"><h3>Programming courses</h3><div class="meta">Certified in C, C++, Python and Java</div></div>
+<div class="card"><h3>Typewriting</h3><div class="meta">English senior grade · Tamil senior grade</div></div>
+</div>
+</section>
+
+<div class="alt" id="projects"><div>
+<h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Project title</h3><div class="meta">Python · your tech stack</div>
+<p>Describe the problem it solves, what you built, and the result in two or three lines.</p>
+<div class="meta"><b>Role:</b> what you personally built</div></article>
+<article class="card"><h3>Project title</h3><div class="meta">Java · your tech stack</div>
+<p>Describe the problem it solves, what you built, and the result in two or three lines.</p>
+<div class="meta"><b>Role:</b> what you personally built</div></article>
+</div>
+<p class="note">Replace these placeholders with your real MCA and college projects. Add a GitHub link to each.</p>
+</div></div>
+
+<section id="education">
+<h2>Education</h2>
+<div class="grid">
+<div class="card"><div class="meta">Pursuing · Final year</div><h3>Master of Computer Applications (MCA)</h3><div class="meta">Add your college name</div></div>
+<div class="card"><div class="meta">2022 – 2025</div><h3>Bachelor of Computer Science</h3><div class="meta">Jamal Mohamed College</div><div class="big">80%</div><div class="meta">CGPA</div></div>
+<div class="card"><div class="meta">2021 – 2022</div><h3>Higher Secondary (HSC)</h3><div class="meta">St Joseph's Girls Higher Secondary School</div><div class="big">76%</div><div class="meta">Percentage</div></div>
+</div>
+</section>
+
+<div class="alt" id="experience"><div>
+<h2>Experience</h2>
+<div class="tl">
+<h3>UI/UX Design Intern</h3>
+<div class="meta">ILIFE Academy</div>
+<p>Learned to design user-friendly interfaces and think from the user's side, which now shapes how I build front ends. Add one or two lines on what you designed or delivered.</p>
+</div>
+</div></div>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="grid">
+<div class="card"><h3>Email</h3><a href="mailto:dhanchithu04@gmail.com">dhanchithu04@gmail.com</a></div>
+<div class="card"><h3>Phone</h3><a href="tel:+919789398245">+91 97893 98245</a></div>
+<div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/" rel="noopener">Add your LinkedIn URL</a></div>
+<div class="card"><h3>Location</h3>Trichy, Tamil Nadu</div>
+</div>
+</section>
+
+<footer>© 2026 M. Dhanapackiam</footer>
+</body>
+</html>

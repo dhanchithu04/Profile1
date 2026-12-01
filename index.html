@@ -3,117 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>M. Dhanapackiam – Software Developer</title>
+<title>M. Dhanapackiam – Software Developer Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--soft:#eef6fd;--blue:#2f8fe0;--deep:#0f3a63;--ink:#17314a;--mute:#5d7690;--line:#d6e7f6;--card:#fff;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1b2a;--soft:#12263a;--blue:#6bb8f5;--deep:#dcecfb;--ink:#e3eef9;--mute:#9bb4cc;--line:#22405c;--card:#122638}}
+:root{--bg:#FAFAFA;--tint:#EDF6F4;--teal:#0A7C6E;--teal-d:#065148;--coral:#FF6B35;--amber:#F59E0B;--ink:#1c2f2c;--mute:#566b67;--line:#d8e6e3;--card:#fff;--chip:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a1a;--tint:#112424;--teal:#3cc2b0;--coral:#FF6B35;--amber:#F59E0B;--amber:#F59E0B;--ink:#e8f2f1;--mute:#9dbbb9;--line:#24413f;--card:#132828;--chip:#132828}}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:Sora,Inter,sans-serif;color:var(--deep);margin:0}
-a{color:var(--blue)}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:14px 16px}
-nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
-nav a:hover{color:var(--blue)}
-section{max-width:960px;margin:0 auto;padding:64px 22px}
-.hero{background:linear-gradient(180deg,var(--soft),var(--bg));max-width:none;padding:0}
-.hero-in{max-width:960px;margin:0 auto;padding:88px 22px 72px}
-.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.1;letter-spacing:-.02em}
-.hero .role{font:600 clamp(18px,2.6vw,24px) Sora,sans-serif;color:var(--blue);margin:14px 0 18px}
-.hero p{max-width:560px;color:var(--mute);margin:0 0 28px}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0;color:var(--teal-d)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h1,:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) h3{color:var(--ink)}}
+a{color:var(--teal-d)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) a{color:var(--teal)}}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:3px solid var(--teal);display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:14px 16px}
+nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:14.5px;border-bottom:2px solid transparent}
+nav a:hover{border-bottom-color:var(--coral)}
+section{max-width:960px;margin:0 auto;padding:60px 22px}
+.hero{background:linear-gradient(135deg,#0A7C6E 0%,#065148 100%);max-width:none;padding:0;color:#FAFAFA}
+.hero-in{max-width:960px;margin:0 auto;padding:84px 22px 64px}
+.hero h1{color:#FAFAFA;font-size:clamp(34px,6vw,58px);line-height:1.1;letter-spacing:-.02em}
+.role{font:600 clamp(18px,2.6vw,24px) Sora,sans-serif;color:#FFD27A;margin:14px 0 18px}
+.hero p{max-width:600px;color:#eef5e2;margin:0 0 26px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--blue)}
-.btn.p{background:var(--blue);color:#fff}
-.btn.s{color:var(--blue)}
-h2{font-size:28px;margin-bottom:26px;padding-bottom:10px;border-bottom:3px solid var(--blue);display:inline-block}
-.alt{background:var(--soft);max-width:none}
-.alt>div{max-width:960px;margin:0 auto;padding:64px 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{font-size:18px;margin-bottom:6px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid #FF6B35}
+.btn.p{background:#FF6B35;color:#2a1208}
+.btn.s{color:#FAFAFA}
+h2{font-size:28px;margin-bottom:26px;padding-bottom:10px;display:inline-block;border-bottom:4px solid;border-image:linear-gradient(90deg,var(--teal),var(--amber),var(--coral)) 1}
+.alt{background:var(--tint);max-width:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.alt>div{max-width:960px;margin:0 auto;padding:60px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;padding:22px}
+.card:nth-child(3n+2){border-top-color:var(--amber)}.card:nth-child(3n){border-top-color:var(--coral)}
+.card h3{font-size:17px;margin-bottom:6px}
 .meta{color:var(--mute);font-size:14px}
-.big{font:700 34px Sora,sans-serif;color:var(--blue);margin:8px 0 2px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0;padding:0;list-style:none}
-.chips li{background:var(--soft);border:1px solid var(--line);color:var(--deep);padding:7px 16px;border-radius:999px;font-weight:500;font-size:15px}
-.alt .chips li{background:var(--card)}
-.sub{font:600 17px Sora,sans-serif;color:var(--deep);margin:26px 0 4px}
-.tl{border-left:3px solid var(--blue);padding-left:22px}
-.note{font-size:13px;color:var(--mute);margin-top:10px}
+.big{font:700 32px Sora,sans-serif;color:var(--teal-d);margin:8px 0 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .big{color:var(--teal)}}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:8px 0 0;padding:0;list-style:none}
+.chips li{background:var(--chip);border:1px solid var(--line);border-left:4px solid var(--teal);padding:6px 14px;border-radius:8px;font-weight:500;font-size:14.5px}
+.chips li:nth-child(3n+2){border-left-color:var(--amber)}.chips li:nth-child(3n){border-left-color:var(--coral)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.sk .card{text-align:center}
+.sk .chips{justify-content:center}
+.ic{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;background:var(--bg);display:grid;place-items:center}
+.ic svg{width:50px;height:50px;fill:none;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.ic .t{stroke:var(--teal)}.ic .o{stroke:var(--coral)}
+.tl{border-left:4px solid var(--amber);padding-left:22px;display:grid;gap:28px}
+.tl h3{font-size:18px}
+ul.b{margin:8px 0 0;padding-left:18px}
+ul.b li{margin-bottom:6px}
+.hero{position:relative;overflow:hidden}
+.hero-in{position:relative;z-index:1}
+.float{position:absolute;inset:0;pointer-events:none;z-index:0}
+.float svg{position:absolute;width:62px;height:62px;fill:none;stroke:#FFD27A;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:.3;animation:fl 7s ease-in-out infinite;transition:transform .25s}
+@keyframes fl{50%{translate:0 -14px}}
+.sk .card,.card{transition:transform .2s,box-shadow .2s}
+.sk .card:hover,.grid .card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(10,124,110,.15)}
+.ic{transition:transform .3s}.sk .card:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.ei{width:26px;height:26px;vertical-align:-6px;margin-right:8px;fill:none;stroke:var(--teal);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.demo{display:block;width:100%;text-align:left;background:#0f2a2a;color:#e6fff9;border:0;border-radius:10px;padding:12px 14px;margin:0 0 14px;font:14px ui-monospace,monospace;cursor:pointer}
+.demo strong{display:block;color:#FFD27A;font-size:18px;margin:4px 0}
+.demo small{color:#9ccfc8}
+.dots i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#FF6B35;margin-right:5px}.dots i:nth-child(2){background:#F59E0B}.dots i:nth-child(3){background:#3cc2b0}
+.radar{display:block;width:170px;max-width:60%;margin:0 auto 6px}
+.rg{fill:none;stroke:var(--teal);stroke-width:1.5;opacity:.5}
+.sweep{transform-origin:100px 100px;animation:sp 4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.blip{fill:var(--coral);cursor:pointer}
+.cap{text-align:center;font-size:13.5px;color:var(--mute);margin:0 0 12px}
+.bar{height:8px;border-radius:99px;background:var(--line);margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--amber));transition:width 1.2s ease}
+.bar.on i{width:var(--w)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 footer{text-align:center;padding:28px 16px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
 <nav aria-label="Sections">
-<a href="#home">Home</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+<a href="#contact">Contact</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a>
 </nav>
 
-<section class="hero" id="home"><div class="hero-in">
+<section class="hero" id="home"><div class="float" aria-hidden="true"><svg viewBox="0 0 64 64" style="left:6%;top:14%;animation-delay:0s"><path d="M22 20l-12 12 12 12M42 20l12 12-12 12M36 14l-8 36"/></svg><svg viewBox="0 0 64 64" style="left:80%;top:10%;animation-delay:1s"><path d="M32 6l20 8v16c0 14-9 24-20 28C21 54 12 44 12 30V14z"/><path d="M23 32l7 7 12-14"/></svg><svg viewBox="0 0 64 64" style="left:88%;top:58%;animation-delay:2s"><circle cx="32" cy="32" r="12"/><circle cx="32" cy="32" r="4"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M14 14l6 6M44 44l6 6M50 14l-6 6M14 50l6-6"/></svg><svg viewBox="0 0 64 64" style="left:70%;top:72%;animation-delay:3s"><ellipse cx="32" cy="16" rx="20" ry="8"/><path d="M12 16v32c0 4.4 9 8 20 8s20-3.6 20-8V16M12 32c0 4.4 9 8 20 8s20-3.6 20-8"/></svg><svg viewBox="0 0 64 64" style="left:4%;top:66%;animation-delay:1.5s"><circle cx="28" cy="28" r="16"/><path d="M40 40l16 16"/></svg><svg viewBox="0 0 64 64" style="left:46%;top:6%;animation-delay:2.5s"><rect x="6" y="10" width="52" height="44" rx="6"/><path d="M16 26l8 6-8 6M30 40h16"/></svg></div><div class="hero-in">
 <h1>M. Dhanapackiam</h1>
-<div class="role">Software Developer · Python · Java · C/C++</div>
-<p>Final-year MCA student who enjoys turning problems into clean, working code. I bring strong fundamentals in programming, careful debugging, and a design eye from my UI/UX internship.</p>
-<div class="btns">
-<a class="btn p" href="mailto:dhanchithu04@gmail.com">Email me</a>
-<a class="btn s" href="#projects">See my projects</a>
-</div>
+<div class="role">MCA student · Aspiring Software Developer</div>
+<p>I write programs in Python, Java, C and C++ and enjoy solving problems step by step. I have also practised web security testing in hands-on lab projects. I am looking for a Software Developer role where I can learn from a strong team and grow.</p>
+<div class="btns"><a class="btn p" href="mailto:dhanchithu04@gmail.com">Email me</a><a class="btn s" href="#projects">See my projects</a></div>
 </div></section>
 
-<section id="skills">
-<h2>Technical skills</h2>
-<div class="sub" style="margin-top:0">Languages</div>
-<ul class="chips"><li>Python</li><li>Java</li><li>C++</li><li>C</li></ul>
-<div class="sub">Professional strengths</div>
-<ul class="chips"><li>Problem solving</li><li>Debugging</li><li>Time management</li><li>Communication</li><li>UI/UX design</li></ul>
-<div class="sub">Certifications</div>
-<div class="grid">
-<div class="card"><h3>Programming courses</h3><div class="meta">Certified in C, C++, Python and Java</div></div>
-<div class="card"><h3>Typewriting</h3><div class="meta">English senior grade · Tamil senior grade</div></div>
-</div>
-</section>
-
-<div class="alt" id="projects"><div>
-<h2>Projects</h2>
-<div class="grid">
-<article class="card"><h3>Project title</h3><div class="meta">Python · your tech stack</div>
-<p>Describe the problem it solves, what you built, and the result in two or three lines.</p>
-<div class="meta"><b>Role:</b> what you personally built</div></article>
-<article class="card"><h3>Project title</h3><div class="meta">Java · your tech stack</div>
-<p>Describe the problem it solves, what you built, and the result in two or three lines.</p>
-<div class="meta"><b>Role:</b> what you personally built</div></article>
-</div>
-<p class="note">Replace these placeholders with your real MCA and college projects. Add a GitHub link to each.</p>
-</div></div>
-
-<section id="education">
-<h2>Education</h2>
-<div class="grid">
-<div class="card"><div class="meta">Pursuing · Final year</div><h3>Master of Computer Applications (MCA)</h3><div class="meta">Add your college name</div></div>
-<div class="card"><div class="meta">2022 – 2025</div><h3>Bachelor of Computer Science</h3><div class="meta">Jamal Mohamed College</div><div class="big">80%</div><div class="meta">CGPA</div></div>
-<div class="card"><div class="meta">2021 – 2022</div><h3>Higher Secondary (HSC)</h3><div class="meta">St Joseph's Girls Higher Secondary School</div><div class="big">76%</div><div class="meta">Percentage</div></div>
-</div>
-</section>
-
-<div class="alt" id="experience"><div>
-<h2>Experience</h2>
-<div class="tl">
-<h3>UI/UX Design Intern</h3>
-<div class="meta">ILIFE Academy</div>
-<p>Learned to design user-friendly interfaces and think from the user's side, which now shapes how I build front ends. Add one or two lines on what you designed or delivered.</p>
-</div>
-</div></div>
-
 <section id="contact">
-<h2>Contact</h2>
+<h2>Contact information</h2>
 <div class="grid">
 <div class="card"><h3>Email</h3><a href="mailto:dhanchithu04@gmail.com">dhanchithu04@gmail.com</a></div>
-<div class="card"><h3>Phone</h3><a href="tel:+919789398245">+91 97893 98245</a></div>
-<div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/" rel="noopener">Add your LinkedIn URL</a></div>
-<div class="card"><h3>Location</h3>Trichy, Tamil Nadu</div>
+<div class="card"><h3>Mobile</h3><a href="tel:+919789398245">+91 97893 98245</a></div>
+<div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/dhanapackiam04" rel="noopener">linkedin.com/in/dhanapackiam04</a></div>
+<div class="card"><h3>GitHub</h3><a href="https://github.com/dhanchithu04" rel="noopener">github.com/dhanchithu04</a></div>
+<div class="card"><h3>Location</h3>Trichy, Tamil Nadu, India</div>
+</div>
+</section>
+
+<div class="alt" id="about"><div>
+<h2>About me</h2>
+<div class="grid">
+<div class="card"><h3>Education</h3><p>MCA student at Jamal Mohamed College, Tiruchirappalli, with a B.Sc. in Computer Science from the same college.</p></div>
+<div class="card"><h3>Summary</h3><p>I have foundational knowledge of programming, databases, automation and software concepts. I gained introductory practical exposure through cybersecurity, RPA and UI/UX design internships. I am interested in an entry-level IT role where I can apply what I have learned, contribute to a team and keep learning new technologies.</p></div>
+</div>
+</div></div>
+
+<div class="bgs"><section id="skills">
+<h2>Technical skills</h2>
+<div class="sk">
+<div class="card"><div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="52" height="44" rx="6" class="t"/><path d="M22 26l-8 6 8 6" class="t"/><path d="M42 26l8 6-8 6" class="t"/><path d="M35 24l-6 16" class="o"/></svg></div><h3>Programming languages</h3><ul class="chips"><li>Python</li><li>Java</li><li>C</li><li>C++</li></ul></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="16" rx="20" ry="8" class="t"/><path d="M12 16v32c0 4.4 9 8 20 8s20-3.6 20-8V16" class="t"/><path d="M12 32c0 4.4 9 8 20 8s20-3.6 20-8" class="o"/></svg></div><h3>Database technologies</h3><ul class="chips"><li>SQL</li><li>DBMS</li><li>RDBMS</li></ul></div>
+</div>
+</section></div>
+
+<div class="alt bge" id="experience"><div>
+<h2>Experience</h2>
+<div class="tl">
+<div><h3><svg class="ei" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l20 8v16c0 14-9 24-20 28C21 54 12 44 12 30V14z"/><path d="M23 32l7 7 12-14"/></svg>Cybersecurity Intern</h3><div class="meta">Cyber Heals Academy</div>
+<ul class="b"><li>Learned cybersecurity concepts, basic security practices and introductory ethical hacking.</li><li>Gained practical exposure to web application security testing and common vulnerabilities through guided labs.</li></ul></div>
+<div><h3><svg class="ei" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="12"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M14 14l6 6M44 44l6 6M50 14l-6 6M14 50l6-6"/></svg>RPA Intern</h3><div class="meta">UiPath Academy · Tool: UiPath</div>
+<ul class="b"><li>Learned RPA fundamentals and how automation can reduce repetitive manual tasks.</li><li>Explored basic UiPath workflows and automation activities for simple process steps.</li></ul></div>
+<div><h3><svg class="ei" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="52" height="44" rx="6"/><path d="M6 24h52M22 24v30"/></svg>UI/UX Design Intern</h3><div class="meta">ILIFE Academy</div>
+<ul class="b"><li>Learned UI/UX basics, including interface layout, usability and user experience.</li><li>Gained exposure to designing simple, user-friendly digital interfaces.</li></ul></div>
+</div>
+</div></div>
+
+<div class="bgp"><section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>DVWA — Web Application Security Testing</h3>
+<button type="button" class="demo" id="vuln" aria-label="Show next vulnerability test"><span class="dots"><i></i><i></i><i></i></span><br><code>$ dvwa --test</code><strong id="vt">SQL Injection</strong><small>Tap to see the next test</small></button>
+<p>Practised testing common web vulnerabilities in a safe lab setup.</p>
+<ul class="b"><li>Tested SQL Injection, Blind SQL Injection, Stored XSS and CSRF at different security levels</li><li>Used Burp Suite and OWASP ZAP to inspect requests and test web security</li></ul>
+<p class="meta"><b>Technologies:</b> DVWA, Kali Linux, Docker, Burp Suite, OWASP ZAP</p></article>
+<article class="card"><h3>Vulnerability Assessment and Port Scanning</h3>
+<svg viewBox="0 0 200 200" class="radar" role="img" aria-label="Radar illustration of a port scan"><circle cx="100" cy="100" r="90" class="rg"/><circle cx="100" cy="100" r="60" class="rg"/><circle cx="100" cy="100" r="30" class="rg"/><path d="M10 100h180M100 10v180" class="rg"/><g class="sweep"><path d="M100 100L100 10A90 90 0 0 1 163.6 36.4Z" fill="rgba(10,124,110,.3)"/></g><circle class="blip" cx="140" cy="70" r="7" tabindex="0"/><circle class="blip" cx="60" cy="120" r="7" tabindex="0"/><circle class="blip" cx="118" cy="146" r="7" tabindex="0"/></svg><p class="cap" id="rt">Tap a dot to see what the scan found</p>
+<p>Scanned a lab environment to find open ports and possible security issues.</p>
+<ul class="b"><li>Ran basic and advanced vulnerability scans with Nessus</li><li>Explored security testing with Metasploit and checked ports manually with Nmap</li></ul>
+<p class="meta"><b>Technologies:</b> Nessus, Metasploit Framework, Nmap, Kali Linux</p></article>
+</div>
+</section></div>
+
+<div class="alt" id="education"><div>
+<h2>Education</h2>
+<div class="grid">
+<div class="card"><div class="meta">2025 – 2027</div><h3>MCA</h3><div class="meta">Jamal Mohamed College, Tiruchirappalli</div><div class="big">84.5%</div><div class="bar"><i style="--w:84.5%"></i></div></div>
+<div class="card"><div class="meta">2022 – 2025</div><h3>B.Sc. Computer Science</h3><div class="meta">Jamal Mohamed College, Tiruchirappalli</div><div class="big">79.7%</div><div class="bar"><i style="--w:79.7%"></i></div></div>
+<div class="card"><div class="meta">2021 – 2022</div><h3>HSC</h3><div class="meta">St. Joseph's Girls Higher Secondary School</div><div class="big">76%</div><div class="bar"><i style="--w:76%"></i></div></div>
+</div>
+</div></div>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="grid">
+<div class="card"><h3>Pre Security Learning Path</h3><div class="meta">TryHackMe</div></div>
+<div class="card"><h3>Cybersecurity Internship</h3><div class="meta">Cyber Heals Academy</div></div>
+<div class="card"><h3>RPA Internship</h3><div class="meta">UiPath Academy</div></div>
+<div class="card"><h3>UI/UX Design Internship</h3><div class="meta">ILIFE Academy</div></div>
+<div class="card"><h3>C, C++ and Python Training</h3><div class="meta">Infinity Design CADD and Tally Institute</div></div>
+<div class="card"><h3>Typewriting, Senior Grade</h3><div class="meta">English and Tamil</div></div>
 </div>
 </section>
 
 <footer>© 2026 M. Dhanapackiam</footer>
+<script>
+(function(){
+var t=["SQL Injection","Blind SQL Injection","Stored XSS","CSRF"],i=0,b=document.getElementById('vuln'),o=document.getElementById('vt');
+if(b)b.addEventListener('click',function(){i=(i+1)%t.length;o.textContent=t[i]});
+var h=document.querySelector('.hero'),f=document.querySelectorAll('.float svg');
+if(h&&!matchMedia('(prefers-reduced-motion: reduce)').matches)h.addEventListener('mousemove',function(e){var r=h.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.forEach(function(s,k){var d=(k%3+1)*14;s.style.transform='translate('+x*d+'px,'+y*d+'px)'})});
+var rt=document.getElementById('rt');
+document.querySelectorAll('.blip').forEach(function(p){function go(){rt.textContent='Open port found in the lab scan'}p.addEventListener('click',go);p.addEventListener('keydown',function(e){if(e.key==='Enter')go()})});
+var bars=document.querySelectorAll('.bar');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.4});bars.forEach(function(x){io.observe(x)})}else{bars.forEach(function(x){x.classList.add('on')})}
+})();
+</script>
 </body>
 </html>
